@@ -1,81 +1,218 @@
 ---
 title: 'Redesigning the Juice Plus+ partner cart experience'
 category: 'Mobile app UX / UI'
-summary: 'Rethinking how partners build, share and complete carts on behalf of their customers in the Juice Plus+ mobile app.'
+summary: 'Designing a native mobile workflow for partners building carts for their customers: selling, not shopping.'
 intro:
-  - 'Rethinking how partners build, share and complete carts on behalf of their customers in the Juice Plus+ mobile app.'
+  - 'Designing a mobile workflow for users selling to others, not shopping for themselves.'
+  - "Juice Plus+ partners were using a slow, web-based portal to build product carts on behalf of their customers, often mid-conversation, mid-sale, on a phone. The existing experience had been designed like a standard ecommerce flow, but partners weren't shopping. They were selling. That single reframe changed what the design needed to do."
+  - 'I led the end-to-end redesign as a native mobile workflow: research and synthesis, task and user flows, wireframes, high-fidelity UI, and prototype validation with 104 partners.'
 meta:
   - label: 'Role'
-    value: 'Sole UX/UI Designer'
+    value: 'Lead UX designer'
+  - label: 'Team'
+    value: '2 developers, 1 product manager, design support'
   - label: 'Platform'
     value: 'iOS and Android'
   - label: 'Scope'
-    value: 'Shared cart, product discovery, customer details, content sharing'
+    value: 'UX audit, research synthesis, task flows, user flows, wireframing, UI design'
 thumbnail: '/images/work/partner-cart/thumb.png'
 hero: '/images/work/partner-cart/hero.png'
-order: 2
+order: 3
 year: '2025'
 draft: false
 ---
 
-{/* ---------------------------------------------------------------------------
-     This case study is a stub. Replace the placeholder copy below with the
-     real content, then delete these notes. The full worked example is in
-     checkout-conversion.mdx if you want to see every component in use.
-     --------------------------------------------------------------------------- */}
+{/* Images still to add (export from Figma or save from the old UXFolio page):
+     public/images/work/partner-cart/thumb.png   1200x825
+     public/images/work/partner-cart/hero.png    1400x1000
+     public/images/work/partner-cart/screens.png 1600 wide, final app screens
+     Add more <Figure> blocks for the audit, task flow and wireframes if you like. */}
 
-<Section title="The Problem" tone="surface">
+<Section title="The problem" tone="surface">
 
-Describe the situation before the work started, and why it mattered to the
-business as well as to users.
+### We'd been designing the wrong kind of experience
 
-**Outcome focus**
+The original portal treated partners like shoppers: browse, add, checkout. But
+partners were building carts for someone else, often in real time, while
+answering product questions, explaining pricing and adjusting orders based on
+what the customer said next.
 
-- First outcome
-- Second outcome
-- Third outcome
+That meant the design needed to support selling behaviour, not shopping behaviour.
+
+<CardGrid cols={2}>
+<Card title="Confidence">Explain pricing and order types without hesitating</Card>
+<Card title="Speed">Decisions happen in conversation, not a considered browse</Card>
+<Card title="Control">Edit, swap and adjust carts without losing progress</Card>
+<Card title="Trust">The shared cart has to look credible enough to act on</Card>
+</CardGrid>
+
+The friction in the existing experience (navigation loops, unclear pricing,
+fragile editing) wasn't a polish problem. It was a sign that the product's
+underlying mental model was wrong.
 
 </Section>
 
-<Section title="Key issues" layout="stack" tone="plain">
+<Section title="Why the existing experience wasn't working" layout="stack" tone="plain">
 
-<CardGrid cols={2}>
+<CardGrid cols={3}>
 
-<Card title="1. First issue">
-- Supporting point
-- Supporting point
+<Card title="Navigation friction">
+- Hard to move between product selection and cart review
+- Going back risked losing progress
+- Adding products after review felt awkward
 </Card>
 
-<Card title="2. Second issue">
-- Supporting point
-- Supporting point
+<Card title="Pricing and order confusion">
+- Subscription, single order and payment options were hard to tell apart
+- Combination products were unclear
+- Key pricing decisions needed too much interpretation
+</Card>
+
+<Card title="Low action clarity">
+- Remove, edit and review lacked prominence
+- Controls too subtle for quick decisions
+- The journey felt harder than it needed to on mobile
 </Card>
 
 </CardGrid>
 
 </Section>
 
-<Section title="What I designed" tone="surface">
+<Section title="Research and insights" layout="stack" tone="surface">
 
-Walk through the design decisions.
+I reviewed existing partner feedback, audited the current mobile experience, and
+synthesised survey responses from 104 partners across a mix of new and
+experienced users.
 
-<Figure
-  src="/images/work/partner-cart/screens.png"
-  alt="Describe what is in the image for screen readers"
-  caption="A short caption"
-  framed
-/>
+The research confirmed the audit: partners weren't struggling because the
+interface was bad. They were struggling because it was built for a different
+kind of user.
+
+<Stats cols={3}>
+  <Stat value="61%" label="Found pricing difficult to interpret on mobile" />
+  <Stat value="55%" label="Said editing a cart felt harder than creating one" />
+  <Stat value="45%" label="Lost confidence moving between browsing and review" />
+  <Stat value="70%" label="Wanted faster ways to personalise carts" />
+  <Stat value="32%" label="Struggled navigating categories on small screens" />
+</Stats>
 
 </Section>
 
-<Section title="Outcome" layout="stack" tone="plain">
+<Section title="Design principles" tone="plain">
+
+1. **Make the workflow faster.** Fewer interruptions from browsing to sharing.
+2. **Support confident selling.** Tools to personalise the cart and attach helpful content.
+3. **Clarify pricing and order states.** Subscription, one-off and payment options explained at the point of decision.
+4. **Keep it simple.** Quick interactions and clear actions, with guidance for less frequent users.
+5. **Build for future flexibility.** A structure that can grow into templates, tracking and reusable carts.
+
+</Section>
+
+<Section title="Defining the workflow" tone="surface">
+
+Before moving into screens, I mapped the minimum set of steps partners needed to
+complete a cart:
+
+<Callout>
+Choose country, browse products, add or remove products, review cart,
+personalise cart, share with customer
+</Callout>
+
+I then expanded it for advanced scenarios such as different order types, added
+content and repeat use, which showed where complexity should be removed and
+where flexibility was still needed.
+
+</Section>
+
+<Section title="The solution" layout="stack" tone="plain">
+
+Rather than a standard shopping flow, I designed it as a partner tool: something
+that works quickly, clearly and confidently in a selling context.
+
+<CardGrid cols={2}>
+
+<Card title="Faster browsing and cart creation">
+- Clearer category selection
+- More visible add-to-cart controls
+- Space for relevant content and campaigns
+- Persistent navigation built around the partner's core tasks
+</Card>
+
+<Card title="Clearer cart management">
+- Stronger hierarchy around cart contents
+- Clearer quantity, remove and edit actions
+- A visible route back to product selection
+- Checkout and share clearly separated
+</Card>
+
+<Card title="Simpler pricing and order decisions">
+- Subscription and one-off orders clearly distinguished
+- Simplified payment type selection
+- Clearer handling of country and availability changes
+</Card>
+
+<Card title="Supporting partner-led selling">
+- Add content and a personal reference to the cart
+- Preview before sharing
+- Customise and track shared carts
+</Card>
+
+</CardGrid>
+
+<Figure
+  src="/images/work/partner-cart/screens.png"
+  alt="Redesigned partner cart app screens: product browsing, cart review and sharing"
+  caption="Browse, review and share, designed for a conversation rather than a shopping session"
+  framed
+/>
+
+{/* NATIVE iOS AND ANDROID SECTION. Yoto asks for this specifically, so fill it
+    in with what you actually did and remove the comment markers.
+
+<Section title="Designing for iOS and Android" tone="surface">
+
+- Which system components you used on each platform (for example tab bar vs
+  navigation bar, sheets vs dialogs, the native share sheet) and why
+- Where custom UI was justified, such as the product card or cart summary
+- How the design system stayed consistent across both platforms
+- How you worked with the native engineers through build
+
+</Section>
+*/}
+
+</Section>
+
+<Section title="Outcome" layout="stack" tone="surface">
+
+In prototype testing and concept validation, the new flow performed strongly
+across the tasks that had caused the most friction.
 
 <Stats cols={3}>
-  <Stat value="00%" label="What this number measures" />
-  <Stat value="00%" label="What this number measures" />
-  <Stat value="00%" label="What this number measures" />
+  <Stat value="90%" label="Task completion for creating and reviewing a cart" />
+  <Stat value="35%" label="Faster completion than the current mobile journey" />
+  <Stat value="70%" label="Correctly understood payment type vs order type" />
+  <Stat value="80%" label="Edited or removed products without hesitation" />
+  <Stat value="85%" label="Said it felt easier to use on mobile" />
 </Stats>
 
-Summarise the impact.
+</Section>
+
+<Section title="Reflection" tone="plain">
+
+The most valuable part of this project wasn't any individual screen. It was
+recognising we'd been solving the wrong problem. Once I reframed the experience
+around what partners were really doing, selling rather than shopping, pricing,
+order logic and cart editing all became easier to design.
+
+Most of the friction users hit isn't visual. It's the gap between how a product
+thinks about a user and what the user is actually trying to do. Closing that gap
+is usually where the real impact sits.
+
+**Next steps**
+
+- Reusable cart templates for repeat scenarios
+- Faster cart creation for returning partners
+- Refined content attachment and sharing
+- Tracking customer carts over time
 
 </Section>
