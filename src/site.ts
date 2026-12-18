@@ -5,16 +5,16 @@
 export const site = {
   name: 'Georgie Hewitt',
   shortName: 'Georgie',
-  role: 'Senior UX/UI Designer',
+  role: 'Product Designer',
   domain: 'georgiedoesdesign.com',
   url: 'https://georgiedoesdesign.com',
   email: 'hello@georgiedoesdesign.com',
   location: 'London',
 
   // Used as the browser tab title on the home page and for social sharing
-  tagline: 'Senior UX/UI Designer',
+  tagline: 'Product Designer, e-commerce and native apps',
   description:
-    'Product Designer based in London, designing intuitive, high-performing digital experiences across checkout, authentication and conversion flows.',
+    'Product Designer in London who designs how people discover, choose and buy, across web and native apps: bundles, checkout, subscriptions and conversion.',
 
   // Put your CV PDF in public/ and reference it here
   cv: '/georgie-hewitt-cv.pdf',

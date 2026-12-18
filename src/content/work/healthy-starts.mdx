@@ -1,0 +1,198 @@
+---
+title: 'Healthy Starts, a family bundle that leads with the offer'
+category: 'E-commerce / Bundles'
+summary: 'Redesigning how parents build a Healthy Starts bundle: their own subscription plus a free, age-matched product for their child, on one page across desktop and mobile.'
+intro:
+  - 'Healthy Starts gives a young person aged 4 to 25 free Juice Plus+ product for as long as an adult in the family holds a qualifying subscription. It is one of the most generous offers the brand has, and the purchase flow was hiding it.'
+  - 'I redesigned the bundle builder so parents see the offer first, pick what fits their child without doing the maths, and know exactly what they will pay and when it will arrive.'
+meta:
+  - label: 'Role'
+    value: 'Sole UX/UI Designer'
+  - label: 'Platform'
+    value: 'Shopify Plus, responsive web (1440 and 390)'
+  - label: 'Scope'
+    value: 'Offer positioning, bundle builder, age-band logic, pricing and delivery summary, cart handoff, partner variant'
+thumbnail: '/images/work/healthy-starts/thumb.png'
+hero: '/images/work/healthy-starts/hero.png'
+order: 1
+year: '2026'
+draft: false
+---
+
+<Section title="The problem" tone="surface">
+
+Parents arriving at Healthy Starts were asked about their child before they
+understood what they were getting. Eligibility rules, age bands and a handling
+fee all came up front, so a free product read like a form to fill in.
+
+The buyer is usually a busy parent on a phone, often new to the brand, and
+sometimes building a cart that a Juice Plus+ partner has shared with them.
+
+**Outcome focus**
+
+- Open on the offer, not the paperwork
+- Make the right free product for the child obvious
+- Show the full price and delivery promise before the cart
+- Collect a child's details only where they are actually needed
+
+</Section>
+
+<Section title="Key issues" layout="stack" tone="plain">
+
+<CardGrid cols={2}>
+
+<Card title="1. Leading with the child's age">
+- The first decision was the age band, before any product or price
+- Parents had to work out eligibility before they saw the value
+</Card>
+
+<Card title="2. Pricing that needed a calculator">
+- The free product carries a $12 handling fee per shipment
+- Pay monthly or pay in full changes how that fee is shown
+- Each extra child needs a second qualifying subscription and adds its own fee
+</Card>
+
+<Card title="3. A child's data, asked for too early">
+- Name and full date of birth were requested on the bundle page
+- When a partner shares a cart, those fields must not be pre-filled for someone else's child
+</Card>
+
+<Card title="4. A brief that kept moving">
+- A product owner set direction and revised it several times
+- Partners needed a faster way to build carts for customers on the same page
+</Card>
+
+</CardGrid>
+
+</Section>
+
+<Section title="Constraints" tone="surface">
+
+- One free product per qualifying adult subscription
+- Two age bands decide eligibility: 4 to 12 get a child's order, 13 to 25 an adult order
+- A full date of birth is required, because it moves a young person up a band and winds the free product down as they age out
+- Both orders ship together to one address every four months
+- Shopify cart and checkout limits, and building only from the Shopify DS NEW design system
+- Copy must never suggest children get free product automatically with any subscription
+
+</Section>
+
+<Section title="Opening on the offer" tone="plain">
+
+I rewrote the page around "get a free product with your subscription". The hero
+states the offer and the age range in one line, then answers the two questions
+parents ask first: is it really free, and what do I pay?
+
+<Figure
+  src="/images/work/healthy-starts/offer-hero.png"
+  alt="Healthy Starts hero: free nutrition for kids with your Juice Plus+ subscription, with a Join now button"
+  caption="The offer comes first. Eligibility is one reassuring line under the button"
+/>
+
+<Figure
+  src="/images/work/healthy-starts/is-it-free.png"
+  alt="Two cards comparing what you pay and what they get, with a Worth up to $224 badge"
+  caption="'You pay' and 'They get' side by side, so the value and the cost are read together"
+/>
+
+</Section>
+
+<Section title="A two-step builder" layout="stack" tone="surface">
+
+The builder is two steps on one plain scrolling page rather than an accordion,
+so earlier choices stay in view while parents make the next one.
+
+### Step 1: choose your subscription
+
+Square product cards, two across on mobile, with the monthly price on each.
+The subscription is what unlocks the free supply, so it comes first.
+
+### Step 2: choose their free product
+
+The age band moved from the top of the page to a simple filter inside this step:
+"Who is it for?" with two buttons. Until a band is chosen, an empty state tells
+parents what to do next rather than showing products they can't have.
+
+<Figure
+  src="/images/work/healthy-starts/desktop-builder.png"
+  alt="Desktop bundle builder with product grid, age filter and a bundle summary panel"
+  caption="Desktop: the summary panel shows the running total and what happens next in the cart"
+/>
+
+### A clear price and delivery promise
+
+A summary sits beside the builder on desktop and in a sticky bar on mobile.
+It shows the parent's product, the free product at $0.00, the handling fee,
+the monthly cost and the total every four months, plus the choice to pay
+monthly or in full.
+
+<Figure
+  src="/images/work/healthy-starts/mobile-flow.png"
+  alt="Three mobile screens: the hero, the age filter step with a sticky bar, and the expanded bundle summary"
+  caption="Mobile: the sticky bar guides each step, then expands into the full summary before Add to cart"
+/>
+
+</Section>
+
+<Section title="Designing responsibly for families" tone="plain">
+
+Asking for a child's details is a moment of trust, so I moved it to where it is
+needed and no earlier.
+
+- The bundle page asks only for the age band, which decides eligibility
+- The child's name and date of birth are entered in the cart, by whoever checks out, so a shared cart never carries another family's details
+- The page explains what comes next in the cart before the parent commits
+- Copy states the conditions plainly: one free product per subscription, shipping every four months, and nothing that implies the free product comes with every order
+
+<Figure
+  src="/images/work/healthy-starts/cart-bundle.png"
+  alt="Cart bundle card showing the adult subscription and the free child product marked FREE"
+  caption="In the cart, the bundle stays grouped, with the free product clearly marked"
+/>
+
+</Section>
+
+<Section title="Working through a changing brief" tone="surface">
+
+The direction changed several times, from moving all child details into the
+cart, to allowing either the page or the cart, to a full-page bundling takeover
+prototyped by the product owner. I kept a single source of business rules and
+re-tested each version against it, which made it easier to say what each
+change would cost and what it would break.
+
+The final decision on partners kept things simple: partners see exactly the
+same page as customers, plus one banner at the top that opens a quick cart
+builder for their customers.
+
+</Section>
+
+<Section title="What I'm measuring" layout="stack" tone="plain">
+
+The redesign is built in the design system at desktop and mobile. These are the
+measures I've proposed for launch, each tied to a hypothesis.
+
+<CardGrid cols={2}>
+
+<Card title="Bundle conversion">
+Leading with the offer will increase the share of visitors who add a complete bundle to cart.
+</Card>
+
+<Card title="Step 2 drop-off">
+Showing the age band as a filter, with an empty state, will reduce exits at the free product step.
+</Card>
+
+<Card title="Cart completion">
+Explaining what comes next will reduce abandonment when parents reach the child's details in the cart.
+</Card>
+
+<Card title="Support contacts">
+A clearer price summary will reduce questions about the handling fee and payment schedule.
+</Card>
+
+</CardGrid>
+
+<Callout>
+The best offer in the range only works if parents can understand it in a few seconds.
+</Callout>
+
+</Section>
